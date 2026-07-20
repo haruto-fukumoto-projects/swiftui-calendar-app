@@ -11,14 +11,14 @@ SwiftUIで制作した予定管理アプリです。
 ## Screenshots
 
 <p align="center">
-    <img src="./docs/images/Schedules-notifi.png" width="280" alt="予定通知画面">
-    <img src="./docs/images/Schedules-calendar.png" width="280" alt="カレンダー画面">
-    <img src="./docs/images/Schedules-list.png" width="280" alt="予定一覧画面">
+    <img src="./docs/images/Schedules-calendar.png" width="220" alt="カレンダー画面">
+    <img src="./docs/images/Schedules-list.png" width="220" alt="予定一覧画面">
+    <img src="./docs/images/Schedules-notifi.png" width="220" alt="予定通知画面">
 <p>
 
 ## Demo
 
-https://github.com/user-attachments/assets/
+https://github.com/user-attachments/assets/4bd8e1a2-2d19-4ece-b356-940da3cccc9d
 
 ## 主な機能
 
